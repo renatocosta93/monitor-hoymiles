@@ -120,7 +120,8 @@
     1533,
     1534,
     1535,
-    1536
+    1536,
+    1537
   ],
   "leituras_horarias": {
     "07": 262.0,
@@ -138,7 +139,8 @@
     "10": "chuva",
     "11": "chuva",
     "12": "nublado",
-    "13": "nublado"
+    "13": "nublado",
+    "14": "chuva"
   },
   "historico_clima": {
     "2026-09-05": {
@@ -654,7 +656,7 @@
     "2026-11-29": {
       "sol": 0,
       "nublado": 5,
-      "chuva": 2,
+      "chuva": 3,
       "predominio": "nublado"
     }
   }
