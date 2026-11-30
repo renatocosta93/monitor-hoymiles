@@ -461,7 +461,7 @@
         
                 <span class="status-text">Online (Gerando)</span>
             </div>
-            <p class="location">📍 Vargem Grande Paulista - SP | Atualizado às 30/11/2026 - 08:00</p>
+            <p class="location">📍 Vargem Grande Paulista - SP | Atualizado às 30/11/2026 - 09:00</p>
             
             <div class="btn-sync-wrapper">
                 <button id="btnAtualizar" class="btn-sync" onclick="solicitarAtualizacao()">
@@ -472,8 +472,8 @@
 
         <div class="card power-card-compact">
             <div class="stat-label">Potência Instantânea de Geração</div>
-            <div class="power-val">1936.90 <span style="font-size: 20px;">W</span></div>
-            <div class="power-sub">43,0% da capacidade instalada (4500 Wp)</div>
+            <div class="power-val">4551.20 <span style="font-size: 20px;">W</span></div>
+            <div class="power-sub">101,1% da capacidade instalada (4500 Wp)</div>
         </div>
 
         <!-- RADAR METEOROLÓGICO -->
@@ -482,17 +482,34 @@
                 <div class="radar-title">
                     <span>🌤️ Radar Meteorológico & Tendência Solar</span>
                 </div>
-                <span class="radar-tag" style="background-color: rgba(16, 185, 129, 0.2); color: #10b981; border: 1px solid #10b981;">
-                    Muito Favorável
+                <span class="radar-tag" style="background-color: rgba(239, 68, 68, 0.2); color: #ef4444; border: 1px solid #ef4444;">
+                    Alerta de Chuva
                 </span>
             </div>
             <div style="font-size: 12px; color: var(--text-main); margin-bottom: 8px;">
-                Agora: <b>☀️ Céu Limpo (26.0°C)</b> — Condições favoráveis de geração solar.
+                Agora: <b>⛅ Nublado (22.9°C)</b> — Probabilidade de chuva subindo (71%). Espera-se queda de irradiação.
             </div>
             <div class="radar-grid">
                 
-        <div style="font-size: 11px; color: var(--text-muted); text-align: center; width: 100%; padding: 6px;">
-            Condições estáveis para o período.
+        <div class="radar-block">
+            <div class="radar-hour">10h</div>
+            <div class="radar-icon">⛅</div>
+            <div class="radar-temp">24.1°C</div>
+            <div class="radar-sub">☁️ 100% | 💧 20%</div>
+        </div>
+        
+        <div class="radar-block">
+            <div class="radar-hour">11h</div>
+            <div class="radar-icon">🌧️</div>
+            <div class="radar-temp">24.6°C</div>
+            <div class="radar-sub">☁️ 59% | 💧 48%</div>
+        </div>
+        
+        <div class="radar-block">
+            <div class="radar-hour">12h</div>
+            <div class="radar-icon">🌧️</div>
+            <div class="radar-temp">24.5°C</div>
+            <div class="radar-sub">☁️ 73% | 💧 71%</div>
         </div>
         
             </div>
@@ -512,8 +529,8 @@
                 </div>
             </div>
             <div style="display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted); margin-top: 4px;">
-                <span>Amortizado: <b style="color: #ffffff;">R$ 1.648,19</b> de R$ 13.400,00</span>
-                <span>Saldo: <b style="color: #fca5a5;">R$ 11.751,81</b></span>
+                <span>Amortizado: <b style="color: #ffffff;">R$ 1.650,76</b> de R$ 13.400,00</span>
+                <span>Saldo: <b style="color: #fca5a5;">R$ 11.749,24</b></span>
             </div>
             <div style="font-size: 11px; color: #a7f3d0; margin-top: 6px;">
                 ⏳ Prazo restante estimado: <b>~1,7 anos</b> <i>(Ritmo diário atual)</i>
@@ -547,16 +564,16 @@
             </div>
             <div class="hourly-grid">
                 <div class="hourly-block">
-                    <div class="hourly-block-lbl">07h</div>
-                    <div class="hourly-block-val">0,00 kWh</div>
-                </div>
-                <div class="hourly-block">
                     <div class="hourly-block-lbl">07h às 08h</div>
                     <div class="hourly-block-val">0,00 kWh</div>
                 </div>
+                <div class="hourly-block">
+                    <div class="hourly-block-lbl">08h às 09h</div>
+                    <div class="hourly-block-val">2,52 kWh</div>
+                </div>
                 <div class="hourly-block" style="border-color: #10b981;">
                     <div class="hourly-block-lbl">Variação</div>
-                    <div class="hourly-block-val" style="color: #10b981;">+100%</div>
+                    <div class="hourly-block-val" style="color: #10b981;">+100,0%</div>
                 </div>
             </div>
             <div style="font-size: 11px; color: #94a3b8; text-align: center; margin-top: 8px;">
@@ -592,15 +609,15 @@
             <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
                 <div>
                     <div style="font-size: 11px; color: var(--text-muted);">CO₂ Mitigado (Total)</div>
-                    <div style="font-size: 16px; font-weight: 800; color: #ffffff;">678,7 kg</div>
+                    <div style="font-size: 16px; font-weight: 800; color: #ffffff;">679,7 kg</div>
                 </div>
                 <div>
                     <div style="font-size: 11px; color: var(--text-muted);">Árvores Salvas</div>
-                    <div style="font-size: 16px; font-weight: 800; color: #6ee7b7;">~37,7 🌳</div>
+                    <div style="font-size: 16px; font-weight: 800; color: #6ee7b7;">~37,8 🌳</div>
                 </div>
             </div>
             <div style="font-size: 11px; color: #d1fae5; margin-top: 6px;">
-                🍃 Hoje: <b>0,65 kg</b> de emissões de carbono neutralizadas.
+                🍃 Hoje: <b>1,71 kg</b> de emissões de carbono neutralizadas.
             </div>
         </div>
 
@@ -613,29 +630,29 @@
                 Janela Monitorada: 06h00 às 18h00 (12h úteis de sol por dia)
             </div>
             <div class="climate-progress-bar">
-                <div class="climate-seg-sol" style="width: 40.6%;" title="Sol: 40.6%"></div>
-                <div class="climate-seg-nublado" style="width: 29.6%;" title="Nublado: 29.6%"></div>
-                <div class="climate-seg-chuva" style="width: 29.9%;" title="Chuva: 29.9%"></div>
+                <div class="climate-seg-sol" style="width: 41.9%;" title="Sol: 41.9%"></div>
+                <div class="climate-seg-nublado" style="width: 29.2%;" title="Nublado: 29.2%"></div>
+                <div class="climate-seg-chuva" style="width: 28.9%;" title="Chuva: 28.9%"></div>
             </div>
             <div class="climate-grid">
                 <div class="climate-box">
                     <span class="climate-box-title" style="color: #f59e0b;">☀️ Sol Pleno</span>
-                    <div class="climate-box-val">17d (144h)</div>
-                    <span class="climate-box-sub">40.6% do mês</span>
+                    <div class="climate-box-val">18d (145h)</div>
+                    <span class="climate-box-sub">41.9% do mês</span>
                 </div>
                 <div class="climate-box">
                     <span class="climate-box-title" style="color: #94a3b8;">⛅ Nublado</span>
-                    <div class="climate-box-val">6d (105h)</div>
-                    <span class="climate-box-sub">29.6% do mês</span>
+                    <div class="climate-box-val">6d (101h)</div>
+                    <span class="climate-box-sub">29.2% do mês</span>
                 </div>
                 <div class="climate-box">
                     <span class="climate-box-title" style="color: #60a5fa;">🌧️ Chuva</span>
-                    <div class="climate-box-val">7d (106h)</div>
-                    <span class="climate-box-sub">29.9% do mês</span>
+                    <div class="climate-box-val">6d (100h)</div>
+                    <span class="climate-box-sub">28.9% do mês</span>
                 </div>
             </div>
             <div style="font-size: 11px; color: #cbd5e1; text-align: center; margin-top: 8px;">
-                Aproveitamento Solar Útil: <b style="color: #10b981;">53.9%</b> do período
+                Aproveitamento Solar Útil: <b style="color: #10b981;">55.0%</b> do período
             </div>
         </div>
 
@@ -645,8 +662,8 @@
                 <div class="farol-info">
                     <span class="farol-title">Meta Diária</span>
                     <div class="farol-inline">
-                        <span class="farol-kwh-line">1,56 / 18,82 kWh</span>
-                        <span class="farol-pct-tag" style="color: #ef4444;">8,3%</span>
+                        <span class="farol-kwh-line">4,08 / 18,82 kWh</span>
+                        <span class="farol-pct-tag" style="color: #ef4444;">21,7%</span>
                     </div>
                 </div>
             </div>
@@ -674,13 +691,13 @@
         <div class="grid-cards">
             <div class="card">
                 <div class="stat-label">Geração de Hoje</div>
-                <div class="stat-val">1,56 kWh</div>
-                <div class="stat-sub">Economia: R$ 1,59 | Pico: 1.937 W</div>
+                <div class="stat-val">4,08 kWh</div>
+                <div class="stat-sub">Economia: R$ 4,16 | Pico: 4.551 W</div>
             </div>
             <div class="card">
                 <div class="stat-label">Acumulado no Mês</div>
                 <div class="stat-val">562,38 <span style="font-size: 14px;">kWh</span></div>
-                <div class="stat-sub">Economia: R$ 573,63 | 0,35 HSP</div>
+                <div class="stat-sub">Economia: R$ 573,63 | 0,91 HSP</div>
             </div>
         </div>
 
@@ -699,7 +716,7 @@
                 </div>
                 <div class="dtu-item">
                     <span class="dtu-item-title">Última Sincronização</span>
-                    <span class="dtu-item-val">🕒 30/11/2026 - 08:00</span>
+                    <span class="dtu-item-val">🕒 30/11/2026 - 09:00</span>
                     <span class="dtu-item-sub">Status: Nuvem Hoymiles OK</span>
                 </div>
             </div>
@@ -713,63 +730,63 @@
             <div class="topology-container">
                 <div class="topo-node-total">
                     <div class="topo-total-title">Total da Usina</div>
-                    <div class="topo-total-val">1936.90 W</div>
+                    <div class="topo-total-val">4551.20 W</div>
                 </div>
                 <div class="topo-branch-line"></div>
                 <div class="topo-inverters-wrapper">
                     
         <div class="topo-inverter-col">
             <div class="topo-inv-box">
-                <div class="topo-inv-pow">1007.2 W</div>
+                <div class="topo-inv-pow">2366.6 W</div>
                 <div class="topo-inv-sn">Inversor 1: 1424A384C2EA</div>
             </div>
             <div class="topo-panels-stack">
         
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 84C2EA-1</span>
-                    <span class="topo-panel-pow">484.2 W</span>
+                    <span class="topo-panel-pow">1137.8 W</span>
                 </div>
             
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 84C2EA-2</span>
-                    <span class="topo-panel-pow">290.5 W</span>
+                    <span class="topo-panel-pow">682.7 W</span>
                 </div>
             
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 84C2EA-3</span>
-                    <span class="topo-panel-pow">251.8 W</span>
+                    <span class="topo-panel-pow">591.7 W</span>
                 </div>
             
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 84C2EA-4</span>
-                    <span class="topo-panel-pow">232.4 W</span>
+                    <span class="topo-panel-pow">546.1 W</span>
                 </div>
             </div></div>
         <div class="topo-inverter-col">
             <div class="topo-inv-box">
-                <div class="topo-inv-pow">929.7 W</div>
+                <div class="topo-inv-pow">2184.6 W</div>
                 <div class="topo-inv-sn">Inversor 2: 1424A3849A18</div>
             </div>
             <div class="topo-panels-stack">
         
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 849A18-1</span>
-                    <span class="topo-panel-pow">387.4 W</span>
+                    <span class="topo-panel-pow">910.2 W</span>
                 </div>
             
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 849A18-2</span>
-                    <span class="topo-panel-pow">271.2 W</span>
+                    <span class="topo-panel-pow">637.2 W</span>
                 </div>
             
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 849A18-3</span>
-                    <span class="topo-panel-pow">232.4 W</span>
+                    <span class="topo-panel-pow">546.1 W</span>
                 </div>
             
                 <div class="topo-panel-box">
                     <span class="topo-panel-id">📦 849A18-4</span>
-                    <span class="topo-panel-pow">271.2 W</span>
+                    <span class="topo-panel-pow">637.2 W</span>
                 </div>
             </div></div>
                 </div>
