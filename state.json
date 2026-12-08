@@ -116,7 +116,7 @@
     "2026-12-05": 6.61,
     "2026-12-06": 8.6,
     "2026-12-07": 18.45,
-    "2026-12-08": 1.77
+    "2026-12-08": 4.78
   },
   "data_bom_dia_enviado": "2026-12-08",
   "data_fechamento_enviado": "2026-12-07",
@@ -124,15 +124,18 @@
   "mensagens_armazenadas": [
     1664,
     1665,
-    1666
+    1666,
+    1667
   ],
   "leituras_horarias": {
     "07": 383.0,
-    "08": 1.77
+    "08": 1.77,
+    "09": 4.78
   },
   "clima_horas_hoje": {
     "07": "nublado",
-    "08": "sol"
+    "08": "sol",
+    "09": "chuva"
   },
   "historico_clima": {
     "2026-09-05": {
@@ -701,9 +704,9 @@
     },
     "2026-12-08": {
       "sol": 1,
-      "nublado": 5,
-      "chuva": 6,
-      "predominio": "chuva"
+      "nublado": 1,
+      "chuva": 1,
+      "predominio": "sol"
     }
   }
 }
