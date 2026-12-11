@@ -1,9 +1,9 @@
 {
   "dia_ativo": true,
   "fechamento_enviado": false,
-  "data_atual": "2026-12-10",
-  "meta_kwh": 18.5,
-  "previsao_desc": "Ensolarado (18°C a 28°C, 5.0 HSP)",
+  "data_atual": "2026-12-11",
+  "meta_kwh": 25.46,
+  "previsao_desc": "Pancadas de Chuva (18.8°C a 26.8°C, 6.9 HSP)",
   "ultimo_alerta": "",
   "historico_dias": {
     "2026-08-26": 14.72,
@@ -118,54 +118,21 @@
     "2026-12-07": 18.45,
     "2026-12-08": 23.67,
     "2026-12-09": 22.44,
-    "2026-12-10": 10.55
+    "2026-12-10": 10.55,
+    "2026-12-11": 0.57
   },
-  "data_bom_dia_enviado": "2026-12-10",
+  "data_bom_dia_enviado": "2026-12-11",
   "data_fechamento_enviado": "2026-12-10",
   "mensagens_do_dia": [],
   "mensagens_armazenadas": [
-    1694,
-    1695,
-    1696,
-    1697,
-    1698,
-    1699,
-    1700,
-    1701,
-    1702,
-    1703,
-    1704,
-    1705,
-    1706
+    1707,
+    1708
   ],
   "leituras_horarias": {
-    "07": 367.0,
-    "08": 1.07,
-    "09": 2.12,
-    "10": 3.33,
-    "11": 3.84,
-    "12": 4.92,
-    "13": 6.36,
-    "14": 8.24,
-    "15": 8.75,
-    "16": 9.46,
-    "17": 10.15,
-    "18": 10.5,
-    "19": 10.55
+    "07": 0.57
   },
   "clima_horas_hoje": {
-    "07": "sol",
-    "08": "chuva",
-    "09": "chuva",
-    "10": "nublado",
-    "11": "chuva",
-    "12": "chuva",
-    "13": "chuva",
-    "14": "chuva",
-    "15": "chuva",
-    "16": "chuva",
-    "17": "nublado",
-    "18": "nublado"
+    "07": "nublado"
   },
   "historico_clima": {
     "2026-09-05": {
@@ -748,6 +715,12 @@
       "sol": 1,
       "nublado": 3,
       "chuva": 8,
+      "predominio": "chuva"
+    },
+    "2026-12-11": {
+      "sol": 1,
+      "nublado": 5,
+      "chuva": 6,
       "predominio": "chuva"
     }
   }
