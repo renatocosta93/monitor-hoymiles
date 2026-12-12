@@ -132,7 +132,8 @@
     1724,
     1725,
     1726,
-    1727
+    1727,
+    1728
   ],
   "leituras_horarias": {
     "07": 475.0,
@@ -147,7 +148,8 @@
     "09": "nublado",
     "10": "chuva",
     "11": "nublado",
-    "12": "chuva"
+    "12": "chuva",
+    "13": "chuva"
   },
   "historico_clima": {
     "2026-09-05": {
@@ -741,7 +743,7 @@
     "2026-12-12": {
       "sol": 0,
       "nublado": 4,
-      "chuva": 2,
+      "chuva": 3,
       "predominio": "nublado"
     }
   }
