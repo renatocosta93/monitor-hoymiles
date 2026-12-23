@@ -131,20 +131,23 @@
     "2026-12-20": 29.64,
     "2026-12-21": 28.97,
     "2026-12-22": 29.72,
-    "2026-12-23": 1.2
+    "2026-12-23": 2.67
   },
   "data_bom_dia_enviado": "2026-12-23",
   "data_fechamento_enviado": "2026-12-22",
   "mensagens_do_dia": [],
   "mensagens_armazenadas": [
     1883,
-    1884
+    1884,
+    1885
   ],
   "leituras_horarias": {
-    "07": 1.2
+    "07": 1.2,
+    "08": 2.67
   },
   "clima_horas_hoje": {
-    "07": "nublado"
+    "07": "nublado",
+    "08": "nublado"
   },
   "historico_clima": {
     "2026-09-05": {
