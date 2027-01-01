@@ -140,7 +140,7 @@
     "2026-12-29": 30.74,
     "2026-12-30": 28.59,
     "2026-12-31": 27.6,
-    "2027-01-01": 2.88
+    "2027-01-01": 5.01
   },
   "data_bom_dia_enviado": "2027-01-01",
   "data_fechamento_enviado": "2026-12-31",
@@ -148,15 +148,18 @@
   "mensagens_armazenadas": [
     2014,
     2015,
-    2016
+    2016,
+    2017
   ],
   "leituras_horarias": {
     "07": 0.83,
-    "08": 2.88
+    "08": 2.88,
+    "09": 5.01
   },
   "clima_horas_hoje": {
     "07": "sol",
-    "08": "sol"
+    "08": "sol",
+    "09": "nublado"
   },
   "historico_clima": {
     "2026-09-05": {
@@ -868,10 +871,10 @@
       "predominio": "sol"
     },
     "2027-01-01": {
-      "sol": 1,
-      "nublado": 5,
-      "chuva": 6,
-      "predominio": "chuva"
+      "sol": 2,
+      "nublado": 1,
+      "chuva": 0,
+      "predominio": "sol"
     }
   }
 }
